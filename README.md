@@ -1,5 +1,7 @@
 # Fineweb-zhtw
 
+After preparing the sample files, follow one article through the [cleaning scripts](scripts) into [data](data). Record its document ID and the first stage where the text changes or disappears. Check the [pipeline implementation](src) and [dependencies](requirements.txt) before comparing different dumps.
+
 ## Installation
 Clone repo with submodules
 ```bash
